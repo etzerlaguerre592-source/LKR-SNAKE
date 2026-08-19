@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>LKR SNAKE 🐍</title>
+    <link rel="stylesheet" href="jwet.css">
+</head>
+<body>
+
+    <audio id="gameMusic" src="Trenex.mp3" loop></audio>
+
+    <button id="menuToggleBtn" class="menu-toggle-btn">☰ Meni</button>
+
+    <button id="pauseBtn" class="pause-toggle-btn">⏸️</button>
+
+    <div class="game-container">
+        <h1> LKR SNAKE 🐍</h1>
+        
+        <div class="score-board">
+            Pwen: <span id="score">0</span> | Nivo: <span id="currentLevelDisplay">1</span>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+        </div>
+        
+        <button id="startBtn" class="action-btn">Kòmanse</button>
+
+        <div id="gameMenu" class="game-menu">
+            <div class="menu-header">
+                <h3>⚙️ Meni</h3>
+                <button id="closeMenuBtn" class="close-menu-btn">❌</button>
+            </div>
+
+            <div class="menu-section">
+                <h4>🎚️ Konfigirasyon</h4>
+                <select id="levelSelect">
+                    <option value="1">Level 1 (Pi dousman)</option>
+                    <option value="2">Level 2</option>
+                    <option value="3">Level 3</option>
+                    <option value="4">Level 4</option>
+                    <option value="5">Level 5</option>
+                    <option value="6">Level 6</option>
+                    <option value="7">Level 7</option>
+                    <option value="8">Level 8</option>
+                    <option value="9">Level 9</option>
+                    <option value="10">Level 10 (Pi rapid 🔥)</option>
+                </select>
+            </div>
+
+            <div class="menu-section">
+                <h4>🏆HIGHSCORES</h4>
+                <ol id="highScoresList">
+                    <li>0</li>
+                    <li>0</li>
+                    <li>0</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="mobile-controls">
+            <button class="ctrl-btn" id="btnUp">⬆️</button>
+            <div class="horizontal-ctrls">
+                <button class="ctrl-btn" id="btnLeft">⬅️</button>
+                <div class="spacer"></div>
+                <button class="ctrl-btn" id="btnRight">➡️</button>
+            </div>
+            <button class="ctrl-btn" id="btnDown">⬇️</button>
+        </div>
+    </div>
+
+    <script src="jwet.js"></script>
+</body>
+</html>
